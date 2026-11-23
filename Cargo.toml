@@ -20,7 +20,7 @@ missing_docs = "warn"
 [dependencies]
 cfbk = { git = "https://git.corbet.ch/corbet-libre/cfbk", branch = "main" }
 privacypass = { git = "https://github.com/raphaelrobert/privacypass", branch = "main" }
-blind-rsa-signatures = "0.17"
+blind-rsa-signatures = "0.18"
 async-trait = "0.1"
 typenum = "1"
 sha2 = "0.11"
